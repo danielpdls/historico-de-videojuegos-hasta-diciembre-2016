@@ -10,6 +10,10 @@ El análisis considera ventas por región, plataformas, géneros, calificaciones
 
 Identificar qué factores influyen en el éxito comercial de un videojuego y detectar tendencias relevantes por plataforma, género y región.
 
+## Dataset
+
+El proyecto utiliza un conjunto de datos histórico de videojuegos con información sobre ventas por región, plataforma, género, año de lanzamiento, puntuaciones de usuarios/críticos y clasificación ESRB. El dataset fue utilizado con fines académicos durante el bootcamp de Data Science de TripleTen.
+
 ## Tecnologías utilizadas
 
 - Python
@@ -44,7 +48,7 @@ Identificar qué factores influyen en el éxito comercial de un videojuego y det
 
 El análisis completo se encuentra en el notebook:
 
-`analisis_ventas_videojuegos.ipynb`
+`video-game-sales-analysis.ipynb`
 
 ## Recomendaciones de negocio
 
