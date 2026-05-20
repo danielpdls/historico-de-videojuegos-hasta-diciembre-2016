@@ -1,52 +1,54 @@
-# historico-de-videojuegos-hasta-diciembre-2016
-Analisis descriptivo sobre ventas de videojuegos en diversas plataformas de 1980 a 2016
+# Análisis de ventas de videojuegos
 
-Análisis de Ventas de Videojuegos (1980–2016)
+## Descripción del proyecto
 
-Este proyecto presenta un análisis exploratorio de datos (EDA) de un conjunto de ventas globales de videojuegos en diversas plataformas desde 1980 hasta 2016. El objetivo principal es identificar patrones y características clave que puedan ayudar a planificar una campaña de marketing exitosa para 2017, con base en los datos históricos.
+Este proyecto presenta un análisis exploratorio de datos sobre ventas globales de videojuegos en distintas plataformas entre 1980 y 2016. El objetivo es identificar patrones comerciales que ayuden a planificar una campaña de marketing para 2017 con base en datos históricos.
 
-Objetivos del Proyecto
+El análisis considera ventas por región, plataformas, géneros, calificaciones de usuarios y críticos, así como clasificaciones ESRB.
 
-Limpiar y preparar los datos eliminando valores nulos y transformando tipos de datos.
+## Objetivo
 
-Analizar la dinámica de ventas por plataforma, identificando ciclos de vida de cada una.
+Identificar qué factores influyen en el éxito comercial de un videojuego y detectar tendencias relevantes por plataforma, género y región.
 
-Estudiar la relación entre reseñas (usuarios y críticos) y las ventas.
+## Tecnologías utilizadas
 
-Determinar los géneros y plataformas más rentables.
+- Python
+- pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Jupyter Notebook
 
-Comparar las preferencias de los usuarios en diferentes regiones (NA, EU, JP).
+## Proceso realizado
 
-Evaluar el impacto de las clasificaciones ESRB en el rendimiento regional de ventas.
+- Limpieza y preparación de datos.
+- Transformación de tipos de datos.
+- Análisis de ventas por plataforma y ciclo de vida.
+- Comparación de ventas por región: Norteamérica, Europa y Japón.
+- Análisis de géneros más rentables.
+- Evaluación de la relación entre reseñas de usuarios, reseñas de críticos y ventas.
+- Análisis del impacto de clasificaciones ESRB.
+- Pruebas de hipótesis estadísticas.
 
-Realizar pruebas de hipótesis sobre diferencias de comportamiento entre mercados.
+## Principales hallazgos
 
-Tecnologías Utilizadas
+- Las plataformas más exitosas, como PS2, X360 y Wii, mostraron ciclos comerciales aproximados de 10 años.
+- Las reseñas de críticos presentaron mayor relación con las ventas que las reseñas de usuarios.
+- Los géneros con mejor desempeño global fueron Action, Sports y Shooter.
+- Las preferencias regionales mostraron diferencias importantes: Japón tuvo mayor afinidad por Role-Playing, mientras que Norteamérica y Europa mostraron mayor concentración en Action y Sports.
+- Las clasificaciones ESRB tuvieron mayor influencia en Norteamérica y Europa que en Japón.
+- Para planificar campañas de 2017, se recomienda priorizar datos recientes, especialmente a partir de 2012.
 
-Python
+## Archivo principal
 
-pandas, matplotlib, seaborn
+El análisis completo se encuentra en el notebook:
 
-Jupyter Notebook
+`analisis_ventas_videojuegos.ipynb`
 
-Principales Hallazgos
+## Recomendaciones de negocio
 
-Las plataformas más exitosas (como PS2, X360, Wii) mostraron un ciclo de vida de ~10 años.
-
-Las reseñas de críticos profesionales tienen correlación moderada con las ventas, mientras que las reseñas de usuarios muestran poca o ninguna correlación.
-
-Los géneros más rentables globalmente son Action, Sports y Shooter.
-
-Las preferencias varían significativamente por región: Japón prefiere Role-Playing, mientras que en NA y EU dominan Action y Sports.
-
-Las clasificaciones ESRB influyen más en ventas de NA y EU que en JP.
-
-Se recomienda utilizar datos a partir de 2012 para construir un modelo predictivo para 2017.
-
-Próximos pasos
-
-Construir un modelo de predicción de ventas para nuevos juegos en 2017.
-
-Ajustar campañas de marketing según las preferencias regionales.
-
-Explorar combinaciones de plataforma + género más rentables por mercado.
+- Enfocar campañas en plataformas activas y con ventas recientes.
+- Ajustar la estrategia de marketing según preferencias regionales.
+- Priorizar géneros con mayor desempeño por mercado.
+- Considerar las reseñas de críticos como una señal relevante para estimar potencial comercial.
